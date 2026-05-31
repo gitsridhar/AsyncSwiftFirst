@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AsyncSwiftFirst}",
+            "name": "Debug AsyncSwiftFirst",
+            "target": "AsyncSwiftFirst",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug AsyncSwiftFirst"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AsyncSwiftFirst}",
+            "name": "Release AsyncSwiftFirst",
+            "target": "AsyncSwiftFirst",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release AsyncSwiftFirst"
+        }
+    ]
+}
